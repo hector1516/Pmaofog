@@ -136,9 +136,9 @@ enabled provider/model pair that supports tool use.
 
 ## Status
 
-Early version. The baseline test is documented; the full 3/4/10 validation plan
-is in `tests/test-plan.md`. The skill should be tested against real ECCSA tasks
-before being treated as stable.
+Early version. The baseline and the Fix-tier green check are documented in
+`tests/test-plan.md`; the full 3/4/10 validation plan is in that file too. The
+skill should be tested against real ECCSA tasks before being treated as stable.
 
 ## License
 

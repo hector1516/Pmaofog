@@ -51,3 +51,16 @@ Record:
 3. Fix the skill wording before running T2.
 4. Run T3 only after T1 and T2 pass; it is the expensive one.
 5. Revalidate the model roster with the results; do not assume model strengths.
+
+## Run log
+
+### 2026-11-29 — T1 baseline / green
+
+- **Baseline:** a fresh general agent used 2 agents, skipped the skills catalog,
+  skipped the app inventory, produced no Context Pack and used wrong vault paths.
+  See `references/baseline-test.md`.
+- **Green:** a fresh general agent loaded `pmaofog` and returned: tier Fix, 3
+  agents (coordinator, implementer, verifier), 1 writer, all four gates, and the
+  correct Obsidian writeback targets.
+- **Result:** Fix tier passes the planning check. T1 execution, T2 (Common) and
+  T3 (Complex) remain pending.
