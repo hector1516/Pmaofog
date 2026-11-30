@@ -1,0 +1,15 @@
+# Local tooling
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+
+# Editors
+.idea/
+.vscode/
+
+# Python / Node scratch
+__pycache__/
+node_modules/
